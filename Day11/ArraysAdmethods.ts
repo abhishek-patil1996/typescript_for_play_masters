@@ -106,7 +106,7 @@ fruit1.forEach((element)=>
 
   //syntax arrays.every((currentvalue,index,array) {})
 
-  //Ex1
+  //Example1
   
   let evenum1=numbers.every((ele)=>ele%2)
  console.log(" are all the number are even:", evenum1)
